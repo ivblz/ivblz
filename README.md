@@ -1,6 +1,6 @@
 ## Hi there, I'm ivblz 👋
 
-**U can check my <a href="https://proger.dev">website</a>**
+**U can check my <a href="">website</a>**
 
 <a href="https://ivblz.github.io/ivblz/terminal.html">
   <img src="terminal.png" width="465">
